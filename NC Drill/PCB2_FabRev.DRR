@@ -1,0 +1,24 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: PCB2_FabRev.PcbDoc   12/2/2026  9:58:12 AM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII Plated RoundHoles File : PCB2_FabRev-RoundHoles-Plated.TXT
+ASCII Non-Plated RoundHoles File : PCB2_FabRev-RoundHoles-NonPlated.TXT
+ASCII Plated SlotHoles File : PCB2_FabRev-SlotHoles-Plated.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      20mil (0.508mm)                                           Round             5         PTH        3.00inch (76.15mm)
+T2      28mil (0.7mm)                                             Slot              6         PTH        3.15inch (80.09mm)
+T3      28mil (0.711mm)                                           Round             23        PTH        7.18inch (182.50mm)
+T4      32mil (0.8mm)                                             Round             3         PTH        0.16inch (4.00mm)
+T5      39mil (1mm)                                               Round             50        PTH        12.77inch (324.44mm)
+T6      43mil (1.1mm)                                             Round             12        PTH        4.97inch (126.15mm)
+T7      55mil (1.4mm)                                             Round             6         PTH        3.40inch (86.29mm)
+T8      79mil (2mm)                                               Round             4         PTH        2.60inch (66.00mm)
+T9      157mil (4mm)                                              Round             4         NPTH       8.78inch (223.08mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              113
+
+Total Processing Time (hh:mm:ss) : 00:00:00
